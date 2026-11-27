@@ -1,6 +1,6 @@
 # Eric Zamora
 
-Genomic Biotechnologist (B.Sc., UANL) based in Saltillo, Coahuila, Mexico. I work in biological production and I am building my path in bioinformatics and biological data analysis, with a focus on R, Python and SQL.
+Genomic Biotechnologist (B.Sc., UANL) based in Mexico. I work in biological production and I am building my path in bioinformatics and biological data analysis, with a focus on R, Python and SQL.
 
 ## What I work with
 
